@@ -1,0 +1,13 @@
+# Raw data (large; see README for how to obtain) and scraped dataset docs
+OnlineRetail.csv
+details.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
